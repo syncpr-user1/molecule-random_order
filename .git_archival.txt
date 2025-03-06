@@ -1,4 +1,4 @@
-node: 47e609bc4f0ed05e62ce071ecd63d137e60a6778
-node-date: 2024-03-12T09:27:31Z
-describe-name: v24.2.0-6-g47e609bc4f
-ref-names: 
+node: 0a5ec06263b300ad010a1269c58645943abd1d6b
+node-date: 2024-03-12T09:46:01Z
+describe-name: v24.2.0-6-g0a5ec06263
+ref-names: macos
