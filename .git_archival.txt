@@ -1,4 +1,4 @@
-node: e076470481ccfaa0cdbeb66e597941e1cec9de35
-node-date: 2024-02-13T11:02:53Z
-describe-name: v24.2.0-7-ge076470481
+node: 47e609bc4f0ed05e62ce071ecd63d137e60a6778
+node-date: 2024-03-12T09:27:31Z
+describe-name: v24.2.0-6-g47e609bc4f
 ref-names: 
